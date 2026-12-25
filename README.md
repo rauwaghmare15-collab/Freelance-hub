@@ -31,7 +31,12 @@ npm run client
 npm run test:backend
 ```
 
-## Demo Credentials (Password: `Password123!`)
+## Demo Credentials
+
+Demo accounts are available for testing.
+Run the seed command to create sample users locally.
+
+For security reasons, passwords are not published in this repository.
 - **Admin:** `admin@freelancehub.com`
 - **Client (Sugar Rush Bakery):** `sugarrush@freelancehub.com`
 - **Client (NovaCloud Labs):** `client@freelancehub.com`
