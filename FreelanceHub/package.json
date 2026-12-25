@@ -1,0 +1,15 @@
+{
+  "name": "freelancehub-sb-works",
+  "version": "1.0.0",
+  "description": "FreelanceHub (SB Works) - Full-Stack MERN Freelancing Platform with Real-Time Chat, Bidding, Escrow & Admin Analytics",
+  "scripts": {
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "seed": "node backend/seed.js",
+    "server": "npm run dev --prefix backend",
+    "start": "node backend/server.js",
+    "client": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test:backend": "node backend/tests/api.test.js"
+  },
+  "license": "MIT"
+}
